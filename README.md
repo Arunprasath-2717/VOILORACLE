@@ -1,5 +1,7 @@
 
 
+Atlox AI (formerly VOILORACLE)
+
 <h1 align="center">🔮 Atlox Ai — AI-Powered Real-Time Global Intelligence Network</h1>
 
 <p align="center">
